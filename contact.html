@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order | Chin's Mini Donut</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h1 class="logo">🍩 Chin's Mini Donut</h1>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Order</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="page-title">
+
+<h2>Order Your Mini Donuts</h2>
+
+<p>Place your order below.</p>
+
+</section>
+
+<section class="checkout">
+
+<label>Select Donut</label>
+
+<select id="product">
+
+<option value="50">Classic Mini Donut - ₱50</option>
+
+<option value="65">Chocolate Mini Donut - ₱65</option>
+
+<option value="70">Matcha Mini Donut - ₱70</option>
+
+<option value="75">Strawberry Mini Donut - ₱75</option>
+
+</select>
+
+<label>Quantity</label>
+
+<input
+type="number"
+id="quantity"
+min="1"
+value="1">
+
+<label>
+
+<input
+type="checkbox"
+id="premium">
+
+Premium Member
+
+</label>
+
+<label>Customer Type</label>
+
+<select id="customerType">
+
+<option value="regular">Regular</option>
+
+<option value="student">Student</option>
+
+<option value="senior">Senior</option>
+
+<option value="pwd">PWD</option>
+
+</select>
+
+<button onclick="checkout()">
+
+Checkout
+
+</button>
+
+</section>
+
+<section class="summary">
+
+<h2>Order Summary</h2>
+
+<p id="subtotal"></p>
+
+<p id="discount"></p>
+
+<p id="shipping"></p>
+
+<p id="total"></p>
+
+
+
+</section>
+
+<section class="status-section">
+
+<h2>Track Order</h2>
+
+<select id="status">
+
+<option value="received">Received</option>
+
+<option value="preparing">Preparing</option>
+
+<option value="ready">Ready</option>
+
+<option value="delivered">Delivered</option>
+
+</select>
+
+<button onclick="checkStatus()">
+
+Check Status
+
+</button>
+
+<p id="statusMessage"></p>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Chin's Mini Donut
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+  </html>
